@@ -1,4 +1,4 @@
-# Data-Analytics-Projectpandas
+# Business Sales Analysis and Prediction Dashboard
 numpy
 matplotlib
 seaborn
